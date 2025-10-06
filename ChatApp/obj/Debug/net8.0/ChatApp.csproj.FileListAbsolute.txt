@@ -39,3 +39,4 @@ D:\ChatApp\ChatApp\obj\Debug\net8.0\refint\ChatApp.dll
 D:\ChatApp\ChatApp\obj\Debug\net8.0\ChatApp.pdb
 D:\ChatApp\ChatApp\obj\Debug\net8.0\ChatApp.genruntimeconfig.cache
 D:\ChatApp\ChatApp\obj\Debug\net8.0\ref\ChatApp.dll
+D:\ChatApp\ChatApp\obj\Debug\net8.0\ChatApp.sourcelink.json
